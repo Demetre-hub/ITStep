@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel</title>
+    <style>
+        input, select, textarea {margin-bottom: 20px}
+        #single, #double, #breakfast, #transfer {margin-bottom: 0}
+    </style>
+</head>
+<body>
+    <h1>Welcome to my Hotel!</h1>
+    <form>
+        <label for="name">სახელი</label><br>
+        <input type="text" name="name" id="name" required><br>
+
+        <label for="surname">გვარი</label><br>
+        <input type="text" name="surname" id="surname" required><br>
+
+        <label for="number">ტელეფონი</label><br>
+        <input type="number" name="number" id="number" required><br>
+
+        <label for="arrival-date">ჩამოსვლის თარიღი</label><br>
+        <input type="date" name="arrival-date" id="arrival-date" required><br>
+
+        <label for="departure-date">გამგზავრების თარიღი</label><br>
+        <input type="date" name="departure-date" id="departure-date" required><br>
+
+        <label for="guests">სტუმრების რაოდენობა</label><br>
+        <input type="number" name="guests" id="guests" required><br>
+
+        <label for="cities">ქალაქი</label>
+        <select name="city" id="cities" required>
+            <option value="tbilisi">თბილისი</option>
+            <option value="batumi">ბათუმი</option>
+            <option value="yasbegi">ყაზბეგი</option>
+        </select><br>
+
+        <label>ოთახის ტიპი<b>:</b></label><br>
+        <label for="single">ერთადგილიანი</label>
+        <input type="radio" name="room" value="single" id="single" required><br>
+        <label for="double">ორადგილიანი</label>
+        <input type="radio" name="room" value="double" id="double" required><br>
+        <label for="family">ოჯახური</label>
+        <input type="radio" name="room" value="family" id="family" required><br>
+
+        <label for="breakfast">საუზმე</label>
+        <input type="checkbox" name="breakfast" id="breakfast"><br>
+        <label for="transfer">ტრანსფერი</label>
+        <input type="checkbox" name="transfer" id="transfer"><br>
+        <label for="parking">პარკინგი</label>
+        <input type="checkbox" name="parking" id="parking"><br>
+
+        <label for="comment">კომენტარი</label><br>
+        <textarea value="comment" name="comment" id="comment"></textarea><br>
+
+        <button>დაჯავშნა</button>
+    </form>
+</body>
+</html>
