@@ -1,0 +1,3 @@
+.requirement {color: tomato}
+.benefit {color: purple}
+.requirement, .benefit {font-size: 20px}
